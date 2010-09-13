@@ -1,1 +1,13 @@
-Welcome to the slwolf wiki!
+==How to Use==
+First you should probably make a folder in your home folder  
+     $ mkdir git
+     $ cd git
+
+Now to clone
+     $ git clone git://github.com/wolfden/slwolf.git
+
+You should now have a directory in your git folder called slwolf and have access to all files
+
+Now to stay current with files in the future, from your home directory
+     $ cd git
+     $ git pull
