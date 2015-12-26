@@ -1,2 +1,2 @@
 ## Table of Contents
-**[What It Is](https://github.com/wolfden/slwolf/wiki/Sabayon-Forensics---Overview#what-it-is)**
+**[What Is Sabayon Forensics](https://github.com/wolfden/slwolf/wiki/Sabayon-Forensics---Overview#what-it-is)**
