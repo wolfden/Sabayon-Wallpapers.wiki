@@ -26,7 +26,7 @@ You can find other mirrors on the official sabayon mirrors page, just have to lo
 * [Sabayon Forensics XFCE 64bit](http://sabayon.c3sl.ufpr.br/iso/daily/Sabayon_Linux_DAILY_amd64_ForensicsXfce.iso)
 * [md5](http://sabayon.c3sl.ufpr.br/iso/daily/Sabayon_Linux_DAILY_amd64_ForensicsXfce.iso.md5)
 
-**Czech Republic:**
+**Czech Republic**
 * [Sabayon Forensics XFCE 64bit](http://ftp.sh.cvut.cz/MIRRORS/sabayon/iso/daily/Sabayon_Linux_DAILY_amd64_ForensicsXfce.iso)
 * [md5](http://ftp.sh.cvut.cz/MIRRORS/sabayon/iso/daily/Sabayon_Linux_DAILY_amd64_ForensicsXfce.iso.md5)
 
